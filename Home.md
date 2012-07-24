@@ -30,6 +30,10 @@ historylinks.register(YourOtherModel)
 
 Once you've registered your models with django-historylinks, run the command `manage.py buildhistorylinks` to store the current set of URLs for your models. From now on, any additions, creations or deletions you make to those models will automatically reflected in the historylinks database.
 
+For more information about registering models with django-historylinks, please visit the [registering models wiki page].
+
+[registering models wiki page]: https://github.com/etianen/django-historylinks/wiki/registering-models
+
 
 How it works
 ------------
@@ -42,4 +46,5 @@ The `historylinks.middleware.HistoryLinkFallbackMiddleware` intercepts outbound 
 More information
 ----------------
 
+*   [Registering models](https://github.com/etianen/django-historylinks/wiki/registering-models)
 *   [Management commands](https://github.com/etianen/django-historylinks/wiki/management-commands)
