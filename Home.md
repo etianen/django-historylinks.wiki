@@ -22,7 +22,7 @@ For each model that you want django-historylinks to track, you'll need to add th
 do this is in the `models.py` file, underneath the definition of the model.
 
 ```python
-import historylinks
+from historylinks import shortcuts as historylinks
 
 historylinks.register(YourModel)
 historylinks.register(YourOtherModel)
