@@ -37,9 +37,9 @@ For more information about registering models with django-historylinks, please v
 How it works
 ------------
 
-Whenever you add or change a model in your site, django-historylinks will store it's current URL against a`GenericForeignKey` to that model. If the URL for that model ever changes (for example, a change to a slug within that model, or a change to your `urls.py`), then django-historylinks will know to redirect any failed attempts to access that URL to the new URL of that model.
+Whenever you add or change an instance of a model on your site, django-historylinks will store its current URL against a`GenericForeignKey` to that instance. If the URL for that object ever changes (for example, a change to a slug within that object, or a change to your `urls.py`), then django-historylinks will know to redirect any failed attempts to access that URL to that object's new URL.
 
-The `historylinks.middleware.HistoryLinkFallbackMiddleware` intercepts outbound HTTP 404 responses and checks to see whether the requested URL matches a legacy model URL that it knows about. If it does, it sends a 301 redirect to the client, ensuring that they are forwarded to the new URL for that model.
+The `historylinks.middleware.HistoryLinkFallbackMiddleware` intercepts outbound HTTP 404 responses and checks to see whether the requested URL matches a legacy URL that it knows about. If it does, it sends a 301 redirect to the client, ensuring that they are forwarded to the new URL for that object.
 
 
 More information
